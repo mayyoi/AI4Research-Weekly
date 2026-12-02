@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "issue": 10,
-  "last_run": "2026-11-25",
+  "issue": 11,
+  "last_run": "2026-12-02",
   "items": [
     {
       "title": "Documenting Trofinetide Treatment Phenotypes in Rett Syndrome with a Dual-LLM Consensus Pipeline",
@@ -824,6 +824,102 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43057624/",
       "column": "方法前沿",
       "first_seen": "2026-11-25"
+    },
+    {
+      "title": "Diffusion-Based Model for Multi-Artifact Removal on OCT-Angiography Superficial Capillary Plexus Images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43032016/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Retinal vascular parameters as AI-driven biomarkers for pulse wave velocity assessment: a telemedicine strategy for cardiovascular risk assessment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42360005/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Retinal image analysis for clinical translation: From deep learning to foundation models, generalization, and trustworthy deployment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42785152/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "HOG-CNN: Integrating Histogram of Oriented Gradients with Convolutional Neural Networks for Retinal Image Classification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41803521/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Contrasting OCT Biomarkers, Visual Acuity, and Response to Corticosteroids in Diabetic and Uveitic Macular Edema.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43022604/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Resolving cell states in spatial transcriptomics with SCATTER",
+      "url": "https://arxiv.org/abs/2611.34798v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "KIT and SCD in Chronic Heart Failure: From Integrative Bioinformatics-Driven Discovery to the Shenfu Decoction Intervention.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120578/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "DIAGNOSTIC ACCURACY OF MULTIMODAL LARGE LANGUAGE MODELS IN RETINAL FUNDUS PHOTOGRAPHY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42640646/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Data-Efficient Transformer Model for Retinal Artery-Vein Segmentation in Landmark-Deficient OCT Angiography.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42990860/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Tissue reconstruction with generative AI",
+      "url": "https://www.nature.com/articles/s41592-026-03332-2",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Attention‑Guided Hybrid Deep Learning with Fibonacci and Annular Ring Handcrafted Features for Glaucoma Detection in Retinal Images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41872395/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+      "url": "https://arxiv.org/abs/2611.31227v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Protocol for cell type annotation of single-cell and single-nucleus RNA- and ATAC-seq datasets of the mouse pituitary gland.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117834/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "PathoInvariant-PD: Mechanism-Guided, Domain-Invariant Learning for Early Parkinson's Disease Detection from Blood Transcriptomes",
+      "url": "https://arxiv.org/abs/2612.00417v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Hybrid deep learning models for diabetic retinopathy stage classification using fundus images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42381712/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Identification of the Mechanisms of Hesperidin Against Hepatocellular Carcinoma Through Integrated Network Pharmacology, Molecular Dynamics Simulation, Machine Learning, and Single-Cell Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121841/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-02"
     }
   ]
 }
