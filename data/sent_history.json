@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "issue": 11,
-  "last_run": "2026-12-02",
+  "issue": 12,
+  "last_run": "2026-12-09",
   "items": [
     {
       "title": "Documenting Trofinetide Treatment Phenotypes in Rett Syndrome with a Dual-LLM Consensus Pipeline",
@@ -920,6 +920,102 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121841/",
       "column": "方法前沿",
       "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Artificial intelligence for clinical decision-making in retinal disorders: From screening and diagnosis to treatment and longitudinal management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42810675/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+      "url": "https://arxiv.org/abs/2612.12226v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Training-free OCT denoising via anatomically guided latent manipulation of a pretrained generative foundation model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42790286/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Correlation between cone photoreceptor density and outer retinal layer thicknesses in intermediate age-related macular degeneration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139953/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+      "url": "https://arxiv.org/abs/2612.08567v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "url": "https://huggingface.co/papers/2612.12434",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "https://arxiv.org/abs/2612.13658v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Beyond the field of view: Radiomics and artificial intelligence for organ-specific and systemic disease prediction from localized medical imaging.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42748665/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "A whole-blood immune signature and a genetically prioritised candidate gene for intervertebral disc degeneration: Integrating mendelian randomisation and single-cell biology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144725/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "External Validation of a Brain Imaging Model for Predicting Psychosis in Clinical High-Risk Cohorts",
+      "url": "https://doi.org/10.64898/2026.10.17.26365769",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation",
+      "url": "https://www.nature.com/articles/s41592-026-03417-y",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "url": "https://arxiv.org/abs/2612.07070v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "url": "https://arxiv.org/abs/2611.40569v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "AI agents for biology",
+      "url": "https://www.nature.com/articles/s41592-026-03418-x",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Vision-language models as zero-shot annotators for animal pose estimation",
+      "url": "https://arxiv.org/abs/2612.13460v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "url": "https://arxiv.org/abs/2612.11642v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-09"
     }
   ]
 }
