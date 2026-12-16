@@ -1,21 +1,20 @@
-时间（UTC）：2026-12-09 10:51:29
+时间（UTC）：2026-12-16 11:37:15
 触发方式：schedule
-运行编号：13
+运行编号：14
 运行结果：success
 
 ----- 运行日志末尾 -----
-  [源] GitHub 生信新工具               抓到   6 条
   [源] Hacker News 热帖             抓到  30 条
-  [源] OpenAI 官方动态                抓到  44 条
-  [源] Google AI 官方博客             抓到  13 条
-  [源] Google DeepMind 博客         抓到   8 条
+  [源] OpenAI 官方动态                抓到  41 条
+  [源] Google AI 官方博客             抓到  18 条
+  [源] Google DeepMind 博客         抓到   9 条
   [源] Nature Methods             抓到   8 条
-  [源] Nature Biotechnology       抓到   7 条
+  [源] Nature Biotechnology       抓到   8 条
   [源] MIT 科技评论 · AI              抓到  10 条
   [源] 量子位（中文）                    抓到  10 条
   [源] Simon Willison 博客          抓到  30 条
   [源] Reddit · ClaudeAI          第 1 次失败，5 秒后重试
-  [源] Reddit · ClaudeAI          失败 HTTP 404
+  [源] Reddit · ClaudeAI          失败 HTTP 429
   [源] Reddit · ChatGPTPro        第 1 次失败，5 秒后重试
   [源] Reddit · ChatGPTPro        失败 HTTP 429
   [源] Reddit · LocalLLaMA        第 1 次失败，5 秒后重试
@@ -29,18 +28,19 @@
   [源] PubMed · 脂质代谢 AI           抓到  30 条
   [源] PubMed · AI 辅助论文写作         抓到  30 条
   [源] PubMed · 生信分析方法            抓到  30 条
-  [源] arXiv · 单细胞与空间方法           抓到  14 条
+  [源] arXiv · 单细胞与空间方法           第 1 次失败，5 秒后重试
+  [源] arXiv · 单细胞与空间方法           失败 TimeoutError
   [源] GitHub · 生信分析工具            抓到   0 条
-  [源] GitHub · 论文写作工具            抓到   0 条
-      原始条目 640 条，失败的源 3 个
+  [源] GitHub · 论文写作工具            抓到   1 条
+      原始条目 559 条，失败的源 6 个
 
 [2/6] 去重与预排序
       进入 AI 评审的候选：90 条
 
 [3/6] 与历史比对，跳过往期已推送内容
-      排除往期 8 条，剩余 82 条
+      排除往期 2 条，剩余 88 条
 
-[4/6] AI 评审（第 12 期，本期专题：文献阅读与笔记）
+[4/6] AI 评审（第 13 期，本期专题：数据分析与统计）
       可用模型：deepseek:deepseek-chat、openai:gpt-4.1-mini、github:openai/gpt-4.1-mini
   [AI] 使用 deepseek:deepseek-chat 评审
   [AI] 正在判断第 1/11 批（8 条）…
@@ -53,14 +53,14 @@
   [AI] 正在判断第 8/11 批（8 条）…
   [AI] 正在判断第 9/11 批（8 条）…
   [AI] 正在判断第 10/11 批（8 条）…
-  [AI] 正在判断第 11/11 批（2 条）…
-      AI 判定完成：达标 25 条，本期保留 16 条
+  [AI] 正在判断第 11/11 批（8 条）…
+      AI 判定完成：达标 13 条，本期保留 13 条
 
 [5/6] 渲染邮件
-      已生成 2026-12-09.html（116558 字符）与 2026-12-09.md
+      已生成 2026-12-16.html（97118 字符）与 2026-12-16.md
 
 [6/6] 发送邮件
 [邮件] 已发送到 171142515@qq.com
-      历史已更新：新增 16 条，期号推进到 12
+      历史已更新：新增 13 条，期号推进到 13
 
 完成 ✅
