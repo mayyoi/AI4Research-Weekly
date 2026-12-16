@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "issue": 12,
-  "last_run": "2026-12-09",
+  "issue": 13,
+  "last_run": "2026-12-16",
   "items": [
     {
       "title": "Documenting Trofinetide Treatment Phenotypes in Rett Syndrome with a Dual-LLM Consensus Pipeline",
@@ -1016,6 +1016,84 @@
       "url": "https://arxiv.org/abs/2612.11642v1",
       "column": "方法前沿",
       "first_seen": "2026-12-09"
+    },
+    {
+      "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193649/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Deep Learning for Diabetic Retinopathy Detection and Severity Grading: Recent Advances, Challenges, and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192783/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Retinal graph neural network for segmentation of retinal vasculature and foveal avascular zone from OCTA images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42190053/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Protocol for constructing a large language model benchmark from human aging omics and clinical data.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179517/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Making Every Cell Count: A Scoping Review of Markers, Methods, and Reporting Standards in Retinal Ganglion Cell Quantification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160552/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "AI-based retinal oculomics: A translational evidence-chain review from ocular detection to systemic risk stratification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182918/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Underrepresented and Underutilized: A Review of African Ophthalmic Datasets for Oculomics and Retinal Prediction of Systemic Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182481/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Integrating Immunogenetics, Single-Cell Transcriptomics, and AI-Assisted Drug Discovery Reveals CXCL10-Associated Immune Remodelling in Breast Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965880/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Blood cancer diagnosis using deep learning a systematic literature review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110667/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "column": "技能配方",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "column": "技能配方",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "column": "技能配方",
+      "first_seen": "2026-12-16"
     }
   ]
 }
