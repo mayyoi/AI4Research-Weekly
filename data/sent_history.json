@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "issue": 13,
-  "last_run": "2026-12-16",
+  "issue": 14,
+  "last_run": "2026-12-23",
   "items": [
     {
       "title": "Documenting Trofinetide Treatment Phenotypes in Rett Syndrome with a Dual-LLM Consensus Pipeline",
@@ -1094,6 +1094,54 @@
       "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "column": "技能配方",
       "first_seen": "2026-12-16"
+    },
+    {
+      "title": "HRDG-Net: Explainable Tri-Branch Hybrid Learning for Diabetic Retinopathy Screening and Severity Grading.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214148/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "An explainable attention-guided framework for multiclass diabetic retinopathy classification using fundus images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170281/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "Cellpose4: improved generalization for biological segmentation",
+      "url": "https://www.nature.com/articles/s41592-026-03283-8",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "url": "https://huggingface.co/papers/2612.35160",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "Noahfereydouni/single-cell-course",
+      "url": "https://github.com/Noahfereydouni/single-cell-course",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "Diabetic Retinopathy Screening in Primary Care: A Narrative Review of Current Evidence, Teleophthalmology, and Artificial Intelligence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180690/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "Bioinformatics-driven biomarker discovery in colorectal cancer: from computational candidates to clinical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217996/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "column": "技能配方",
+      "first_seen": "2026-12-23"
     }
   ]
 }
