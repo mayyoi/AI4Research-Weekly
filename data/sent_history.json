@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "issue": 14,
-  "last_run": "2026-12-23",
+  "issue": 15,
+  "last_run": "2026-12-30",
   "items": [
     {
       "title": "Documenting Trofinetide Treatment Phenotypes in Rett Syndrome with a Dual-LLM Consensus Pipeline",
@@ -1142,6 +1142,78 @@
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "column": "技能配方",
       "first_seen": "2026-12-23"
+    },
+    {
+      "title": "Deep Learning-Derived Retinal Vessel Calibers Across the Prediabetes-Early Diabetes Continuum: Stage-Dependent Differences in Retinal Arteriolar Caliber.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210186/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "A multimodal deep learning framework for retinal analysis in sickle cell disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240205/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251219/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "SpeedAI-Lab/Codar-Bio-Bench",
+      "url": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies",
+      "url": "https://arxiv.org/abs/2612.46827v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "[分享创造] 同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器",
+      "url": "https://www.v2ex.com/t/1268750#reply0",
+      "column": "工具雷达",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236771/",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
+      "url": "https://arxiv.org/abs/2612.45904v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "column": "模型更新",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
+      "url": "https://arxiv.org/abs/2612.46034v1",
+      "column": "方法前沿",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "column": "技能配方",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "title": "[分享创造] 开源一个纯 Rust 写的 AI 原生工程制图引擎 SpecDraw v1.0：8 项确定性几何质检、9 种代码转图、Git 架构可视化 Diff 与原生桌面端",
+      "url": "https://www.v2ex.com/t/1268700#reply0",
+      "column": "工具雷达",
+      "first_seen": "2026-12-30"
     }
   ]
 }
